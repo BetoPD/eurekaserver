@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: eureka-server
+  cloud:
+    loadbalancer:
+      ribbon:
+        enabled: false
+  config:
+    import: optional:configserver:${CONFIGSERVER_URI:http://localhost:8071}
